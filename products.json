@@ -1,0 +1,22 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Dog",
+            "price": 20,
+            "image": "https://hoanghamobile.com/tin-tuc/wp-content/uploads/2024/04/anh-con-cho-4.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Cat",
+            "price": 10,
+            "image": "https://lh3.googleusercontent.com/proxy/k-mDs4L1IxVN6mckRo3zNI4V0uLq0KgkcTHmF-Dt9EdrqYsv8UnqXJiLc1gRz--GqRDDImGTn38KMM2OkIFL3WEe-LJ8FLVR0Tic4dwMgDbEFAeK5PAq1Mg"
+        },
+        {
+            "id": 3,
+            "name": "Mouse",
+            "price": 9,
+            "image": "https://cdn.eva.vn/upload/4-2020/images/2020-10-29/image6-1603965308-52-width600height400.jpg"
+        }
+    ]
+}
